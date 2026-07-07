@@ -1,0 +1,6 @@
+node_modules/
+.env
+state.json
+npm-debug.log*
+bot.log
+.DS_Store
